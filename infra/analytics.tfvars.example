@@ -1,7 +1,0 @@
-# Copy to analytics.tfvars (ignored by git) and fill in.
-project_id      = ""          # the Google Cloud project for the GA4 data
-ga4_property_id = ""          # numbers only, GA4 Admin > Property details
-location        = "US"        # must match the location picked when linking GA4
-lead_events     = ["generate_lead", "form_submit"]
-readers         = []          # e.g. ["user:someone@cohanlegal.com"]
-create_views    = false       # true after the first daily export has arrived
